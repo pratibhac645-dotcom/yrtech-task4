@@ -1,0 +1,5 @@
+{
+  "missing_values": {"age": "median", "city": "mode", "name": "unknown"},
+  "type_conversions": {"age": "int", "salary": "float"},
+  "text_columns": ["name", "city"]
+}
